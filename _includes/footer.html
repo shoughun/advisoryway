@@ -1,0 +1,8 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><a class="brand brand--light" href="{{ '/' | relative_url }}"><span class="brand-mark"><i class="bi bi-compass"></i></span><span><strong>Advisory Way</strong><small>EUROPA</small></span></a><p>Global expertise with a local perspective across Europe and beyond.</p></div>
+    <div><h3>Explore</h3><a href="{{ '/about/' | relative_url }}">About Us</a><a href="{{ '/services/' | relative_url }}">Our Services</a><a href="{{ '/advisors/' | relative_url }}">Our Advisors</a><a href="{{ '/insights/' | relative_url }}">Insights</a></div>
+    <div><h3>Connect</h3><a href="mailto:{{ site.contact.email }}"><i class="bi bi-envelope"></i> {{ site.contact.email }}</a><a href="{{ '/contact/' | relative_url }}"><i class="bi bi-geo-alt"></i> {{ site.contact.headquarters }}</a></div>
+  </div>
+  <div class="container footer-bottom"><span>© {{ 'now' | date: '%Y' }} Advisory Way Europa</span><a href="{{ '/privacy/' | relative_url }}">Privacy</a></div>
+</footer>

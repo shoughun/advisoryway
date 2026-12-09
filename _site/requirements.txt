@@ -1,0 +1,498 @@
+# Project: Barcelona Advisory Hub – Professional Corporate Website
+
+## 1. Project Overview
+
+Act as a senior web designer, UI/UX designer and Jekyll developer.
+
+Design and develop a modern, elegant, professional and responsive corporate website for **Barcelona Advisory Hub**, an international advisory network headquartered in Barcelona, Spain.
+
+The website should take inspiration from:
+
+- Website structure, service presentation, conversion strategy and content organization of https://www.vamoseducationconsultancy.com/
+- Professional branding, color theme, typography, visual presentation and corporate appearance of https://bebs.org/
+
+IMPORTANT:
+Do not copy either website's source code, exact layouts, copyrighted images, logos or text. Create an original design that takes inspiration from their presentation and user experience.
+
+The website should communicate:
+
+**"Global Expertise. A Local Home in Barcelona."**
+
+Barcelona Advisory Hub connects clients with trusted professional advisors across multiple countries, providing local expertise and international collaboration.
+
+Initial country markets:
+
+- Spain (Barcelona Headquarters)
+- India
+- Germany
+- Netherlands
+- Philippines
+- Canada (future expansion)
+
+## 2. Technology Requirements
+
+Use the following technology stack:
+
+- Static site generator: Jekyll
+- Programming language: Ruby / Liquid
+- Frontend: HTML5, CSS3 and JavaScript
+- CSS framework: Bootstrap 5 (or lightweight custom CSS if more appropriate)
+- Icons: Bootstrap Icons or Font Awesome
+- Responsive design: Mobile-first
+- Contact forms: Formspree
+- Hosting compatibility: GitHub Pages
+
+Do not use React, Next.js, Vue, Angular, Django or Node.js as the application framework.
+
+The project must be a genuine Jekyll project that can run locally using:
+
+bundle install
+bundle exec jekyll serve
+
+It must also be deployable through GitHub Pages.
+
+## 3. Brand Identity and Color Theme
+
+Use the visual identity of BEBS as inspiration.
+
+Suggested brand colors:
+
+- Primary Blue: #078FBB
+- Accent Coral/Orange: #E9502C
+- Deep Navy: #173957
+- Light Background: #F5F8FA
+- White: #FFFFFF
+- Body Text: #344054
+- Muted Gray: #667085
+
+Design direction:
+
+- Professional European corporate appearance.
+- Clean, spacious layouts.
+- Large typography and strong headlines.
+- Modern blue sections and coral-colored CTA buttons.
+- White backgrounds with subtle gray sections.
+- Elegant card layouts with soft shadows.
+- Rounded buttons and subtle hover effects.
+- High-quality photography.
+- Subtle animations and transitions.
+- Consistent spacing and visual hierarchy.
+
+Avoid excessive gradients, excessive animations and overly decorative elements.
+
+The overall impression should be an established international consulting and advisory firm.
+
+## 4. Website Navigation
+
+Create a responsive navigation bar with:
+
+- Home
+- About Us
+- Our Services
+- Our Advisors
+- How It Works
+- Insights
+- Contact Us
+
+Include a prominent CTA button:
+
+"Book a Consultation"
+
+The navigation should have:
+
+- Sticky header on desktop.
+- Responsive mobile hamburger menu.
+- Smooth scrolling for section links.
+- Dropdown navigation where appropriate.
+
+## 5. Homepage Design
+
+Create the homepage with the following sections.
+
+### Section A: Hero Banner
+
+Headline:
+
+"Global Expertise. A Local Home in Barcelona."
+
+Supporting text:
+
+"Connecting people, businesses and opportunities through a trusted international network of professional advisors."
+
+CTA buttons:
+
+- Explore Our Services
+- Book a Consultation
+
+Use a high-quality hero image showing an international business meeting or professional advisors collaborating in a modern Barcelona office.
+
+Include subtle visual elements representing international connections.
+
+### Section B: Introduction
+
+Title:
+
+"Your Trusted International Advisory Network"
+
+Explain how Barcelona Advisory Hub connects clients with professional advisors in different countries.
+
+Highlight:
+
+- Local professional expertise.
+- International business connections.
+- Cross-border collaboration.
+- Personalized advisory services.
+- Central coordination from Barcelona.
+
+### Section C: Why Choose Us?
+
+Create three to five professional feature cards:
+
+1. Global Network
+2. Local Expertise
+3. Personalized Advisory
+4. Cross-Border Collaboration
+5. Centralized Coordination
+
+Each card should contain an icon, heading and short description.
+
+### Section D: Our Services
+
+Create visually appealing service cards.
+
+Initial service categories should be configurable and editable.
+
+Suggested services:
+
+- Business Advisory
+- International Business Consulting
+- Market Entry Assistance
+- Business Networking and Referrals
+- Professional and Corporate Advisory
+- Cross-Border Business Coordination
+
+Each service card should include:
+
+- Service title.
+- Description.
+- Relevant image or icon.
+- Learn More button.
+- Consultation CTA.
+
+Do not invent specific regulated services or professional qualifications.
+
+### Section E: Our Global Advisor Network
+
+Create a visual presentation of the international network.
+
+Feature the Barcelona Headquarters in the center, connected to country advisors:
+
+- India
+- Germany
+- Netherlands
+- Philippines
+- Spain
+- Canada
+
+Each advisor card should contain:
+
+- Professional photograph.
+- Advisor name (editable placeholder).
+- Country.
+- Professional title.
+- Short biography.
+- Areas of expertise.
+- Contact or consultation CTA.
+
+Make this section easy to expand when additional countries and advisors are added.
+
+### Section F: How Our Network Works
+
+Display a simple five-step workflow:
+
+1. Client contacts Barcelona Advisory Hub or a local advisor.
+2. Client needs are assessed.
+3. The appropriate country advisor is selected.
+4. Advisors collaborate across borders when necessary.
+5. The client receives coordinated professional guidance.
+
+Use a modern horizontal timeline on desktop and vertical timeline on mobile.
+
+### Section G: Our Advisory Approach
+
+Present the business philosophy:
+
+"Different Places. A Shared Purpose."
+
+Explain that each country advisor brings local expertise while maintaining a common standard of service and collaboration.
+
+### Section H: Consultation CTA
+
+Headline:
+
+"Let's Discuss Your Next Opportunity."
+
+Supporting text:
+
+"Whether you need local expertise or international connections, our advisory network is ready to help."
+
+CTA:
+
+"Request a Consultation"
+
+The button should lead to the contact form.
+
+### Section I: Testimonials
+
+Create a professional testimonial section.
+
+Use clearly identified sample placeholders until actual client testimonials are supplied.
+
+Do not fabricate real customer names, endorsements or success statistics.
+
+### Section J: Final Contact CTA
+
+Headline:
+
+"Let's Build Connections Across Borders."
+
+Include:
+
+- Contact form CTA.
+- Company email placeholder.
+- Social media links.
+- Barcelona headquarters location placeholder.
+
+## 6. Additional Pages
+
+Create the following Jekyll pages:
+
+### About Us
+
+Include:
+
+- Company introduction.
+- Mission and vision.
+- Business philosophy.
+- International network.
+- Why Barcelona is the central coordination hub.
+
+### Our Services
+
+Create detailed descriptions for each service category.
+
+Use reusable service layouts.
+
+### Our Advisors
+
+Create an advisor directory with country filters.
+
+Each advisor should have a dedicated profile page generated through Jekyll collections.
+
+### How It Works
+
+Explain the client inquiry, assessment, referral, collaboration and service delivery process.
+
+### Insights
+
+Create a blog section using Jekyll posts.
+
+Include:
+
+- Article listing.
+- Article detail pages.
+- Categories.
+- Publication dates.
+- Featured images.
+
+### Contact Us
+
+Create a dedicated contact page with the Formspree contact form.
+
+## 7. Formspree Contact Form Integration
+
+Use Formspree as the contact form processing service.
+
+Create a reusable contact form with these fields:
+
+- Full Name (required)
+- Email Address (required)
+- Phone Number
+- Country of Residence
+- Country of Interest
+- Service Interested In
+- Subject
+- Message (required)
+- Privacy Policy Consent (required)
+
+The HTML form should use:
+
+<form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+
+Use the actual Formspree endpoint as a configurable placeholder.
+
+Requirements:
+
+- Use POST submission.
+- Add HTML5 form validation.
+- Include a hidden honeypot spam protection field.
+- Display clear success and error messages.
+- Redirect to a custom thank-you page after successful submission, if configured.
+- Make the form mobile-friendly.
+- Include a privacy consent checkbox.
+- Do not expose API secrets or private credentials in frontend code.
+
+Place the Formspree endpoint in a centralized Jekyll configuration setting.
+
+Example:
+
+contact:
+  formspree_endpoint: "https://formspree.io/f/YOUR_FORMSPREE_ID"
+  email: "info@example.com"
+
+Allow the endpoint to be changed without editing multiple pages.
+
+## 8. Jekyll Project Structure
+
+Organize the project professionally.
+
+Use this structure:
+
+barcelona-advisory-hub/
+│
+├── _config.yml
+├── Gemfile
+├── index.html
+├── about.md
+├── services.md
+├── advisors.md
+├── how-it-works.md
+├── contact.md
+├── thank-you.md
+│
+├── _layouts/
+│   ├── default.html
+│   ├── page.html
+│   ├── post.html
+│   └── advisor.html
+│
+├── _includes/
+│   ├── header.html
+│   ├── footer.html
+│   ├── hero.html
+│   ├── service-card.html
+│   ├── advisor-card.html
+│   ├── contact-form.html
+│   └── seo.html
+│
+├── _data/
+│   ├── navigation.yml
+│   ├── services.yml
+│   └── countries.yml
+│
+├── _advisors/
+│   └── sample-advisor.md
+│
+├── _services/
+│   └── sample-service.md
+│
+├── _posts/
+│   └── sample-article.md
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── main.js
+│   └── images/
+│       ├── hero/
+│       ├── advisors/
+│       ├── services/
+│       └── general/
+│
+└── README.md
+
+Configure Jekyll collections for advisors and services.
+
+Use front matter to manage content dynamically.
+
+## 9. Content Management
+
+The website should be easy to maintain without modifying the core layout.
+
+Use:
+
+- Jekyll Data Files for navigation, countries and service categories.
+- Jekyll Collections for advisors and services.
+- Jekyll Posts for articles and insights.
+- YAML front matter for metadata and page content.
+
+Adding a new country advisor should require creating a new Markdown file rather than modifying the HTML templates.
+
+## 10. SEO and Performance
+
+Implement:
+
+- SEO-friendly URLs.
+- Meta titles and descriptions.
+- Open Graph metadata.
+- XML sitemap.
+- robots.txt.
+- Semantic HTML.
+- Image optimization.
+- Lazy loading.
+- Responsive image sizing.
+- Accessible color contrast.
+- Descriptive image alt text.
+- Fast page loading.
+- Google Analytics placeholder configuration.
+
+## 11. Responsive Design
+
+The website must work properly on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Smartphones.
+
+Prioritize a polished desktop experience without compromising mobile usability.
+
+## 12. Deliverables
+
+Generate the complete working Jekyll project.
+
+Deliver:
+
+1. Complete Jekyll source code.
+2. All HTML layouts and reusable Liquid components.
+3. CSS stylesheets.
+4. JavaScript interactions.
+5. YAML configuration and data files.
+6. Sample advisor and service records.
+7. Formspree integration.
+8. SEO configuration.
+9. README with installation and deployment instructions.
+10. Instructions for changing the Formspree endpoint.
+
+Ensure the project builds successfully using Jekyll.
+
+Do not provide just a design mockup or code snippets. Generate the complete implementation with all required files.
+
+## 13. Development Guidelines
+
+- Keep code modular and maintainable.
+- Follow Jekyll and Liquid best practices.
+- Avoid unnecessary JavaScript dependencies.
+- Use reusable components.
+- Keep all business content editable.
+- Never hardcode the same contact information in multiple places.
+- Do not fabricate company credentials, partnerships, testimonials or statistics.
+- Use clearly labeled placeholders where actual business information is missing.
+- Do not implement a backend or user authentication system; this project is the public-facing corporate website only.
+
+**Final design objective:**
+
+Build a polished, premium international advisory website that looks like an established Barcelona-based consulting organization, combining the content presentation of Vamos Education with the professional blue-and-coral visual identity inspired by BEBS.
+
+The result must be original, credible, responsive, easy to maintain and ready for GitHub Pages deployment.

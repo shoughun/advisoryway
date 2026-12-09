@@ -1,0 +1,30 @@
+title: "Advisory Way Europa"
+email: "info@advisorywayeuropa.com"
+description: "Global expertise. Local insight across Europe and beyond."
+baseurl: "/advisoryway"
+url: "https://shoughun.github.io"
+permalink: pretty
+markdown: kramdown
+future: false
+
+contact:
+  formspree_endpoint: "https://formspree.io/f/YOUR_FORMSPREE_ID"
+  email: "info@advisorywayeuropa.com"
+  phone: "+34 000 000 000"
+  headquarters: "Barcelona, Spain"
+
+analytics:
+  google_id: "G-XXXXXXXXXX"
+
+collections:
+  advisors:
+    output: true
+    permalink: /advisors/:name/
+  services:
+    output: true
+    permalink: /services/:name/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap

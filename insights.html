@@ -1,0 +1,7 @@
+---
+layout: page
+title: Insights
+subtitle: Perspectives on international business, markets and cross-border collaboration.
+description: Read insights from Advisory Way Europa on cross-border advisory topics.
+---
+<section class="section"><div class="container"><div class="post-grid">{% for post in site.posts %}<article class="post-card">{% if post.image %}<a href="{{ post.url | relative_url }}"><img src="{{ post.image }}" alt="{{ post.image_alt | default: post.title }}" loading="lazy"></a>{% endif %}<span class="category-chip">{{ post.category | default: 'Insight' }}</span><p class="post-meta">{{ post.date | date: '%B %-d, %Y' }}</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.excerpt | strip_html | truncate: 130 }}</p><a class="text-link" href="{{ post.url | relative_url }}">Read article <i class="bi bi-arrow-right"></i></a></article>{% else %}<p>No articles have been published yet.</p>{% endfor %}</div></div></section>

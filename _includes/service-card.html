@@ -1,0 +1,1 @@
+<article class="service-card"><div class="service-card-icon"><i class="{{ include.icon | default: 'bi bi-arrow-up-right-circle' }}"></i></div><h3>{{ include.title }}</h3><p>{{ include.description }}</p>{% if include.url %}<a class="text-link" href="{{ include.url | relative_url }}">Explore service <i class="bi bi-arrow-right"></i></a>{% endif %}</article>

@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<section class="profile-section">
+  <div class="container profile-grid">
+    <aside class="profile-aside">
+      <img src="{{ page.image | default: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=85' }}" alt="{{ page.name }}" class="profile-photo">
+      <span class="country-pill"><i class="bi bi-geo-alt"></i> {{ page.country }}</span>
+    </aside>
+    <div class="profile-content">
+      <p class="eyebrow">Advisor profile</p>
+      <h1>{{ page.name }}</h1>
+      <p class="profile-title">{{ page.title }}</p>
+      {{ content }}
+      {% if page.expertise %}<h2>Areas of expertise</h2><div class="tag-list">{% for item in page.expertise %}<span>{{ item }}</span>{% endfor %}</div>{% endif %}
+      <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Arrange a consultation</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,18 @@
+- name: Spain
+  code: ES
+  role: Headquarters
+- name: India
+  code: IN
+  role: Advisor market
+- name: Germany
+  code: DE
+  role: Advisor market
+- name: Netherlands
+  code: NL
+  role: Advisor market
+- name: Philippines
+  code: PH
+  role: Advisor market
+- name: Canada
+  code: CA
+  role: Future expansion

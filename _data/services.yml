@@ -1,0 +1,24 @@
+- title: Business Advisory
+  slug: business-advisory
+  icon: bi bi-bar-chart-line
+  description: Practical guidance for businesses navigating growth, change and cross-border decisions.
+- title: International Business Consulting
+  slug: international-business-consulting
+  icon: bi bi-globe2
+  description: Strategic support that connects your objectives with local market understanding.
+- title: Market Entry Assistance
+  slug: market-entry-assistance
+  icon: bi bi-flag
+  description: Coordinated market research, local context and introductions for new opportunities.
+- title: Business Networking
+  slug: business-networking
+  icon: bi bi-diagram-3
+  description: Relevant professional referrals and carefully considered connections across the network.
+- title: Corporate Advisory
+  slug: corporate-advisory
+  icon: bi bi-buildings
+  description: Organised, multidisciplinary perspectives for corporate initiatives and partnerships.
+- title: Cross-Border Coordination
+  slug: cross-border-coordination
+  icon: bi bi-arrow-left-right
+  description: Clear coordination between advisors, jurisdictions and stakeholders.

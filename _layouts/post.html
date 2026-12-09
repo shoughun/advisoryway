@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article>
+  <header class="page-hero page-hero--compact">
+    <div class="container narrow">
+      <a class="back-link" href="{{ '/insights/' | relative_url }}"><i class="bi bi-arrow-left"></i> All insights</a>
+      <p class="eyebrow light">{{ page.category | default: 'Insights' }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="post-meta">{{ page.date | date: '%B %-d, %Y' }}{% if page.author %} · {{ page.author }}{% endif %}</p>
+    </div>
+  </header>
+  {% if page.image %}<div class="container post-feature"><img src="{{ page.image }}" alt="{{ page.image_alt | default: page.title }}"></div>{% endif %}
+  <div class="container narrow prose">{{ content }}</div>
+</article>
