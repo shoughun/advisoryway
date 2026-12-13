@@ -304,7 +304,9 @@ a {
   gap: 22px;
 }
 .feature-grid {
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1180px;
+  margin-inline: auto;
 }
 .feature-card {
   border: 1px solid var(--line);
@@ -312,6 +314,9 @@ a {
   border-radius: 12px;
   background: white;
   transition: 0.25s;
+  min-height: 230px;
+  text-align: center;
+  padding: 32px 26px;
 }
 .feature-card:hover {
   border-color: #add3e0;
@@ -328,6 +333,7 @@ a {
   color: var(--blue);
   font-size: 1.25rem;
   margin-bottom: 22px;
+  margin-inline: auto;
 }
 .feature-card h3 {
   font-size: 1.05rem;
@@ -1314,5 +1320,39 @@ a {
   .footer-bottom a {
     display: block;
     margin-top: 8px;
+  }
+}
+.purpose-section .section-heading {
+  max-width: 760px;
+  margin-inline: auto;
+  text-align: center;
+}
+.purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1180px;
+  margin-inline: auto;
+}
+.purpose-grid .feature-card {
+  min-height: 470px;
+  padding: 38px 34px;
+  text-align: center;
+}
+.purpose-grid .feature-card p {
+  margin-bottom: 14px;
+  line-height: 1.65;
+}
+@media (max-width: 1050px) {
+  .purpose-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .purpose-grid {
+    grid-template-columns: 1fr;
+  }
+  .purpose-grid .feature-card {
+    min-height: auto;
   }
 }
