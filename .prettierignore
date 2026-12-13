@@ -1,0 +1,8 @@
+_site/
+.jekyll-cache/
+node_modules/
+Gemfile.lock
+
+# Prettier's standard HTML parser can corrupt Jekyll/Liquid expressions.
+*.html
+*.md

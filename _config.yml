@@ -1,6 +1,6 @@
 title: "Advisory Way Europa"
 email: "info@advisorywayeuropa.com"
-description: "Global expertise. Local insight across Europe and beyond."
+description: "Empowering Your Options. Enabling Your Future."
 baseurl: "/advisoryway"
 url: "https://shoughun.github.io"
 permalink: pretty
@@ -10,8 +10,15 @@ future: false
 contact:
   formspree_endpoint: "https://formspree.io/f/YOUR_FORMSPREE_ID"
   email: "info@advisorywayeuropa.com"
-  phone: "+34 000 000 000"
-  headquarters: "Barcelona, Spain"
+  phone: "+63 917 544 8970"
+  whatsapp: "+34 613 59 29 32"
+  locations:
+    - country: Spain
+      flag: "🇪🇸"
+      address: "22-80 Carrer Sant Pere ‘d Abanto, Hostafrancs, Barcelona, Spain"
+    - country: Philippines
+      flag: "🇵🇭"
+      address: "B8 L9 Central City Subd., Cruzada, Legazpi City, Philippines"
 
 analytics:
   google_id: "G-XXXXXXXXXX"

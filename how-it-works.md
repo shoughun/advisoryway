@@ -1,7 +1,48 @@
 ---
 layout: page
-title: How It Works
-subtitle: A simple, transparent process from first inquiry to coordinated support.
-description: Learn how Advisory Way Europa assesses inquiries and connects clients with the right advisors.
+title: How the Network Works
+subtitle: One connected advisory network combining local knowledge with international guidance.
+description: Learn how clients connect with Barcelona or country advisors and receive coordinated cross-border support.
 ---
-<section class="section"><div class="container"><div class="timeline"><div class="timeline-step"><div class="step-number">01</div><div><h3>First contact</h3><p>Contact Advisory Way Europa or speak directly with an advisor in the network.</p></div></div><div class="timeline-step"><div class="step-number">02</div><div><h3>Needs assessment</h3><p>We discuss your objectives, location, timing and the type of perspective you need.</p></div></div><div class="timeline-step"><div class="step-number">03</div><div><h3>Advisor selection</h3><p>We identify the advisor or combination of advisors with relevant local context.</p></div></div><div class="timeline-step"><div class="step-number">04</div><div><h3>Cross-border collaboration</h3><p>Advisors coordinate across jurisdictions when the situation requires it.</p></div></div><div class="timeline-step"><div class="step-number">05</div><div><h3>Coordinated guidance</h3><p>You receive clearly communicated next steps and continuing support where agreed.</p></div></div></div></div></section>
+
+<section class="section">
+  <div class="container">
+    <div class="timeline">
+      <div class="timeline-step">
+        <div class="step-number">01</div>
+        <div>
+          <h3>Contact Barcelona or a country advisor</h3>
+          <p>A client contacts either Barcelona or a country advisor.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-number">02</div>
+        <div>
+          <h3>Assess client needs</h3>
+          <p>The advisor assesses the client's needs.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-number">03</div>
+        <div>
+          <h3>Refer to the right country expert</h3>
+          <p>If another country is relevant, the client is referred to the appropriate country expert.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-number">04</div>
+        <div>
+          <h3>Collaborate across borders</h3>
+          <p>Advisors collaborate across borders to provide seamless support.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-number">05</div>
+        <div>
+          <h3>Receive connected guidance</h3>
+          <p>The client receives both local knowledge and international guidance through one connected advisory network.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

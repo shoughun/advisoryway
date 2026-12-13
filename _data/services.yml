@@ -1,24 +1,36 @@
-- title: Business Advisory
-  slug: business-advisory
-  icon: bi bi-bar-chart-line
-  description: Practical guidance for businesses navigating growth, change and cross-border decisions.
-- title: International Business Consulting
-  slug: international-business-consulting
-  icon: bi bi-globe2
-  description: Strategic support that connects your objectives with local market understanding.
-- title: Market Entry Assistance
-  slug: market-entry-assistance
-  icon: bi bi-flag
-  description: Coordinated market research, local context and introductions for new opportunities.
-- title: Business Networking
-  slug: business-networking
-  icon: bi bi-diagram-3
-  description: Relevant professional referrals and carefully considered connections across the network.
-- title: Corporate Advisory
-  slug: corporate-advisory
-  icon: bi bi-buildings
-  description: Organised, multidisciplinary perspectives for corporate initiatives and partnerships.
-- title: Cross-Border Coordination
-  slug: cross-border-coordination
-  icon: bi bi-arrow-left-right
-  description: Clear coordination between advisors, jurisdictions and stakeholders.
+- title: Education & Study Abroad Advisory
+  slug: education-study-abroad-advisory
+  icon: bi bi-mortarboard
+  description: Clear, personalized guidance for planning education and study abroad opportunities.
+- title: Career & Employability Guidance
+  slug: career-employability-guidance
+  icon: bi bi-briefcase
+  description: Practical career direction focused on employability, skills and long-term progression.
+- title: Immigration Pathway Evaluation
+  slug: immigration-pathway-evaluation
+  icon: bi bi-passport
+  description: An initial review of potential immigration pathways, eligibility considerations and next steps.
+- title: University & Program Selection
+  slug: university-program-selection
+  icon: bi bi-bank
+  description: Support comparing universities and programs based on goals, fit and practical requirements.
+- title: Financial Planning & Cost Assessment
+  slug: financial-planning-cost-assessment
+  icon: bi bi-piggy-bank
+  description: A structured overview of education costs, funding considerations and budget planning.
+- title: Application & Visa Strategy Consultations
+  slug: application-visa-strategy-consultations
+  icon: bi bi-file-earmark-check
+  description: Guidance for organizing applications and preparing a coherent visa strategy.
+- title: Settlement & Lifestyle Guidance
+  slug: settlement-lifestyle-guidance
+  icon: bi bi-house-heart
+  description: Practical context for housing, daily life, wellbeing and settling into a new location.
+- title: Arrival & Relocation Support
+  slug: arrival-relocation-support
+  icon: bi bi-suitcase2
+  description: Coordinated support for the practical steps involved in arrival and relocation.
+- title: Independent Second Opinions
+  slug: independent-second-opinions
+  icon: bi bi-shield-check
+  description: An independent review to clarify options, identify gaps and support informed decisions.

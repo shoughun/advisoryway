@@ -7,6 +7,7 @@ image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fi
 image_alt: "Professionals discussing international business plans"
 description: "Why cross-border opportunities benefit from coordinated local knowledge and clear communication."
 ---
+
 International opportunities rarely exist in isolation. Each market has its own business culture, stakeholder expectations, practical requirements and pace.
 
 ## Start with local context

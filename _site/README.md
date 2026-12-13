@@ -28,7 +28,8 @@ Edit `_config.yml`:
 - Countries: `_data/countries.yml`
 - Service detail collections: `_services/*.md`
 - Advisor profile collections: `_advisors/*.md`
-- Insights: `_posts/*.md`
+- Pricing: `pricing.md`
+- Insights: `_posts/*.md` remain available for optional article pages
 
 Advisor and service records use Jekyll front matter. All names, photographs, testimonials and contact details should be replaced with approved information before publishing.
 

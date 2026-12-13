@@ -1,8 +1,41 @@
 <footer class="site-footer">
   <div class="container footer-grid">
-    <div><a class="brand brand--light" href="{{ '/' | relative_url }}"><span class="brand-mark"><i class="bi bi-compass"></i></span><span><strong>Advisory Way</strong><small>EUROPA</small></span></a><p>Global expertise with a local perspective across Europe and beyond.</p></div>
-    <div><h3>Explore</h3><a href="{{ '/about/' | relative_url }}">About Us</a><a href="{{ '/services/' | relative_url }}">Our Services</a><a href="{{ '/advisors/' | relative_url }}">Our Advisors</a><a href="{{ '/insights/' | relative_url }}">Insights</a></div>
-    <div><h3>Connect</h3><a href="mailto:{{ site.contact.email }}"><i class="bi bi-envelope"></i> {{ site.contact.email }}</a><a href="{{ '/contact/' | relative_url }}"><i class="bi bi-geo-alt"></i> {{ site.contact.headquarters }}</a></div>
+    <div>
+      <a class="brand brand--light" href="{{ '/' | relative_url }}"
+        ><span class="brand-mark"><i class="bi bi-compass"></i></span
+        ><span><strong>Advisory Way</strong><small>EUROPA</small></span></a
+      >
+      <p>"We do not recruit for Europe. We help people decide whether Europe is the right choice for them."</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <a href="{{ '/about/' | relative_url }}">About Us</a
+      ><a href="{{ '/services/' | relative_url }}">Our Services</a
+      ><a href="{{ '/advisors/' | relative_url }}">Our Advisors</a
+      ><a href="{{ '/pricing/' | relative_url }}">Pricing</a>
+    </div>
+    <div>
+      <h3>Connect</h3>
+      <a href="mailto:{{ site.contact.email }}"
+        ><i class="bi bi-envelope"></i> {{ site.contact.email }}</a
+      >
+      <a class="phone-link" href="tel:+639175448970">
+        <i class="bi bi-telephone-fill"></i>
+        <span class="phone-number">+63 917 544 8970</span>
+      </a>
+      <a class="whatsapp-link" href="https://wa.me/34613592932" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-whatsapp"></i>
+        <span class="whatsapp-number">+34 613 59 29 32</span>
+      </a>
+      {% for location in site.contact.locations %}
+      <a href="{{ '/contact/' | relative_url }}">
+        <span class="country-location"><span class="country-flag">{{ location.flag }}</span> {{ location.address }}</span>
+      </a>
+      {% endfor %}
+    </div>
   </div>
-  <div class="container footer-bottom"><span>© {{ 'now' | date: '%Y' }} Advisory Way Europa</span><a href="{{ '/privacy/' | relative_url }}">Privacy</a></div>
+  <div class="container footer-bottom">
+    <span>© {{ 'now' | date: '%Y' }} Advisory Way Europa</span
+    ><a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+  </div>
 </footer>
